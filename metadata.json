@@ -1,0 +1,6 @@
+{
+  "name": "Al Badr Mobile Store",
+  "description": "متجر البدر للجوالات والإكسسوارات — نظام متكامل للتجارة الإلكترونية وإدارة المخزون وIMEI والمبيعات والديون والصيانة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
